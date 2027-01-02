@@ -1,6 +1,6 @@
 {
   "name": "hyoo_js_sandbox",
-  "version": "0.0.20270101154013",
+  "version": "0.0.20270102141851",
   "exports": {
     "node": {
       "import": "./node.mjs",
